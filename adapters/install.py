@@ -36,8 +36,9 @@ SKILL_DIR = os.path.dirname(HERE)
 # 安装时跳过的目录/文件：只装技能运行必需的部分，仓库工程文件不必带过去。
 # LICENSE 必须保留 —— MIT 要求再分发时附带许可声明。
 _SKIP = {
-    "__pycache__", ".git", ".DS_Store", "adapters", "_selftest", ".workbuddy",
-    ".github", ".gitignore", "CONTRIBUTING.md", "requirements.txt",
+    "__pycache__", ".git", ".DS_Store", "adapters", "_selftest", "_e2e",
+    "vq_work", ".workbuddy",
+    ".github", ".gitignore", ".gitattributes", "CONTRIBUTING.md", "requirements.txt",
 }
 
 # 引用段标记：用于幂等追加/移除，避免重复写入
