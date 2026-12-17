@@ -1,0 +1,26 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 运行产物 ----
+vq_work/
+_selftest/
+_e2e/
+_t*/
+_cand/
+*.mp4
+*.docx
+!docs/**/*.docx
+
+# ---- 工具 / 编辑器 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ---- 本地临时 ----
+*.log
+*.tmp

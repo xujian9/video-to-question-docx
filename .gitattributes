@@ -1,0 +1,14 @@
+# 统一换行符：仓库内一律 LF，避免跨平台 diff 噪音
+* text=auto eol=lf
+
+*.py    text diff=python
+*.md    text
+*.yml   text
+*.txt   text
+*.json  text
+
+# 二进制产物不做换行转换
+*.jpg   binary
+*.png   binary
+*.mp4   binary
+*.docx  binary

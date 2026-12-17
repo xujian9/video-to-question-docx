@@ -1,0 +1,72 @@
+name: Bug 反馈
+description: 提取结果不对、流水线报错、环境装不上
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。**请务必附上 `vq_work/` 里的 `layout.json`、`qc.json` 和一张题目裁切图**，
+        这三样能让问题复现效率提高一个数量级。
+
+  - type: input
+    id: video
+    attributes:
+      label: 视频类型
+      description: 考试录屏 / 刷题回放 / 手机拍屏？分辨率大概多少？
+      placeholder: 1280x720 录屏，90 题，每题停留约 3 秒
+    validations:
+      required: true
+
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 出问题的阶段
+      options:
+        - doctor（环境自检）
+        - probe（版式探测）
+        - segment（切题）
+        - extract（导出裁切图）
+        - transcribe（OCR 转写）
+        - qc（质检）
+        - render（Word 渲染）
+        - 不确定 / 整体
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 现象
+      description: 期望什么、实际什么。报错请贴完整输出（设 VQ_DEBUG=1 可拿到完整异常栈）。
+      placeholder: |
+        第 37 题导出的是第 36 题的内容。
+        VQ_DEBUG=1 python scripts/vq.py extract ... 输出：
+        ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现命令
+      description: 你执行的完整命令，含参数
+      render: bash
+    validations:
+      required: true
+
+  - type: textarea
+    id: env
+    attributes:
+      label: 环境
+      description: `python scripts/vq.py doctor` 的输出 + 操作系统
+      render: shell
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我已搜索过现有 Issue，确认不是重复问题
+          required: true

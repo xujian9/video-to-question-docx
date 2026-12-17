@@ -1,0 +1,10 @@
+# 运行必需
+pillow>=9.0
+numpy>=1.21
+python-docx>=0.8.11
+
+# ffmpeg 静态二进制（系统已装 ffmpeg 时可不装）
+imageio-ffmpeg>=0.4.8
+
+# 本地 OCR 引擎（强烈建议；缺失时只能靠视觉模型逐题转写）
+rapidocr-onnxruntime>=1.0
