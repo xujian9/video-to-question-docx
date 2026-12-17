@@ -16,7 +16,7 @@ PR 里凡是"让输出看起来更完整"但内容来源不明的改动，一律
 ## 本地开发
 
 ```bash
-git clone https://github.com/your-name/video-to-question-docx.git
+git clone https://github.com/xujian9/video-to-question-docx.git
 cd video-to-question-docx
 
 python -m pip install -r requirements.txt

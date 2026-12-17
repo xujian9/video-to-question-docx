@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: 排障手册
-    url: https://github.com/your-name/video-to-question-docx/blob/main/references/troubleshooting.md
+    url: https://github.com/xujian9/video-to-question-docx/blob/main/references/troubleshooting.md
     about: 缺号、选项丢失、题干截尾、找不到 ffmpeg 等常见问题，先查这里
   - name: 各 AI 工具安装说明
-    url: https://github.com/your-name/video-to-question-docx/blob/main/adapters/INSTALL.md
+    url: https://github.com/xujian9/video-to-question-docx/blob/main/adapters/INSTALL.md
     about: Claude Code / Cursor / Codex / Windsurf / Cline / Gemini / Copilot 的接入方式

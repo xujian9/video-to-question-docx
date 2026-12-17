@@ -6,7 +6,7 @@
 
 Screen recordings, review sessions, phone-captured screens → stems + options + question types + answer sheet + answer key + QC appendix
 
-[![CI](https://github.com/your-name/video-to-question-docx/actions/workflows/ci.yml/badge.svg)](https://github.com/your-name/video-to-question-docx/actions/workflows/ci.yml)
+[![CI](https://github.com/xujian9/video-to-question-docx/actions/workflows/ci.yml/badge.svg)](https://github.com/xujian9/video-to-question-docx/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](requirements.txt)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-open_spec-green.svg)](SKILL.md)

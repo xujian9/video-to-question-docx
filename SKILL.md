@@ -103,7 +103,7 @@ vq_work/
 └── probe/           采样帧，供人工复核版式
 ```
 
-### 3. 版式确认（probe 之后必做）
+### 4. 版式确认（probe 之后必做）
 
 用 ViewImage 查看 `vq_work/probe/` 里的采样帧，确认两件事：
 
@@ -119,7 +119,7 @@ python "$VQ" probe "<视频>" --work vq_work \
 
 坐标是 `x0,y0,x1,y1` 源视频像素。**右侧必须取到视频宽度**，否则长行尾字被裁掉。
 
-### 4. 视觉模型复核（仅低置信度题目）
+### 5. 视觉模型复核（仅低置信度题目）
 
 `transcribe` 会打印存疑题号清单。把这些题的裁切图交给子代理看图转写，
 结果写入 `vq_work/vision.jsonl`，再融合：
@@ -130,7 +130,7 @@ python "$VQ" merge --work vq_work --only 12,37,58
 
 提示词模板与 JSONL 格式见 `references/vision-review.md`。
 
-### 5. 单题对齐微调
+### 6. 单题对齐微调
 
 某题导出成了相邻题（切题时间偏了）：
 
